@@ -2088,3 +2088,19 @@ body.lb-open { overflow: hidden; }
     .chapters-anim .project-card--wide:not(.cta-card) .subpanel.v-in { opacity: 1; transform: none; }
     .chapters-anim .cv-2 .ct-head > span { transform: translateX(-28px) skewX(-10deg); }
 }
+
+/* =====================================================================
+   MÓVIL — las imágenes y vídeos horizontales de los carruseles se adaptan
+   al ancho de la pantalla (antes: altura fija 230px → una imagen 16:10
+   medía 368px y se salía de la tarjeta). --ar viene del HTML.
+   ===================================================================== */
+@media (max-width: 680px) {
+    .mini-carousel-media {
+        height: auto;
+        width: min(calc(var(--carousel-h) * var(--ar, 0.8)), 78vw);
+    }
+    .video-carousel .video-embed-wrapper {
+        height: auto;
+        width: min(calc(var(--carousel-h) * var(--ar, 0.5625)), 78vw);
+    }
+}
