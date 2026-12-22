@@ -1882,7 +1882,7 @@ body.lb-open { overflow: hidden; }
     font-size: clamp(2.6rem, 5.6vw, 5rem);
 }
 
-.ct-head { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+.ct-head { display: block; overflow: hidden; padding: 0.18em 0 0.06em; margin: -0.18em 0 -0.06em; }
 .ct-head > span { display: inline-block; }
 
 .ct-it {
